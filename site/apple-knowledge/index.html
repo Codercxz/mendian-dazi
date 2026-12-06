@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=42d99f53-f520-4038-a531-174833103f4b
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apple 官方知识库</title>
+<style>
+:root{--ink:#1d1d1f;--muted:#6e6e73;--line:#dedee3;--bg:#f5f5f7;--blue:#06c;--dark:#161617}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{text-decoration:none;color:inherit}.wrap{max-width:1080px;margin:auto;padding:22px 18px 64px}.top{display:flex;justify-content:space-between;align-items:flex-start;margin:5px 2px 22px}.brand{font-size:13px;color:var(--muted)}.brand strong{display:block;color:var(--ink);font-size:23px}.stamp{text-align:right;color:var(--muted);font-size:12px}.hero{background:var(--dark);color:#fff;border-radius:24px;padding:38px 40px}.hero small{color:#a1a1a6;letter-spacing:.12em}.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.06;letter-spacing:-.055em;margin:12px 0}.hero p{max-width:760px;color:#c7c7cc;margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}.stat{border:1px solid #3e3e43;border-radius:13px;padding:13px}.stat b{display:block;font-size:24px}.stat span{font-size:12px;color:#a1a1a6}.search-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin:20px 0}.search-card h2{font-size:19px;margin:0 0 12px}.search-row{display:flex;gap:8px}.search-row input{min-width:0;flex:1;border:1px solid #c7c7cc;border-radius:12px;padding:13px 14px;font:inherit}.search-row button{border:0;border-radius:12px;padding:0 17px;background:#0071e3;color:#fff;font:inherit;white-space:nowrap}.search-help{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;margin-top:10px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.chips button{border:1px solid var(--line);background:#f7f7f8;color:#3a3a3c;border-radius:999px;padding:7px 11px;font-size:12px}.jump{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.jump a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:13px;color:#4b4b50}.section-title{display:flex;justify-content:space-between;align-items:end;margin:32px 2px 13px}.section-title h2{font-size:24px;margin:0}.section-title span{font-size:13px;color:var(--muted)}details{background:#fff;border:1px solid var(--line);border-radius:15px;margin:10px 0;overflow:hidden}summary{list-style:none;cursor:pointer;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:650}summary::-webkit-details-marker{display:none}summary:after{content:'＋';color:var(--muted);font-size:20px;font-weight:400}details[open] summary:after{content:'−'}details[open] summary{border-bottom:1px solid var(--line)}.badge{font-size:12px;color:#606066;background:#f0f0f2;border-radius:999px;padding:4px 9px;margin-left:auto;margin-right:14px;font-weight:500}.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:8px 14px 16px}.item{display:flex;justify-content:space-between;gap:12px;padding:12px 10px;border-bottom:1px solid #eeeef0}.item:nth-last-child(-n+2){border-bottom:0}.item a{color:var(--blue);font-size:14px}.tag{color:var(--muted);font-size:11px;white-space:nowrap;background:#f5f5f7;border-radius:999px;padding:2px 7px;height:max-content}.guide{background:#edf3ff;color:#2456a6}.empty{display:none;background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--muted)}.note{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;color:var(--muted);font-size:13px}.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:28px}.footer a{color:var(--blue)}@media(max-width:720px){.wrap{padding:15px 13px 48px}.hero{padding:28px 22px}.stats,.links{grid-template-columns:1fr}.item:nth-last-child(2){border-bottom:1px solid #eeeef0}.section-title{align-items:flex-start;flex-direction:column}.search-help{display:block}.search-help span{display:block;margin-top:4px}}
+</style>
+<style>
+.hero{display:none}.search-card{padding:8px 10px;margin:28px 0 14px;border-radius:14px}.search-card h2{display:none}.search-help{display:none}.search-row input{padding:9px 11px;font-size:13px}.search-row button{padding:0 12px;border-radius:10px;font-size:13px}.chips{margin-top:6px;gap:5px}.chips button{padding:3px 8px;font-size:11px;line-height:1.35}.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 28px}.product-card{appearance:none;-webkit-appearance:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 8px;text-align:center;color:var(--ink);font:600 15px/1.25 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;cursor:pointer;white-space:nowrap}.product-card.active{background:var(--ink);border-color:var(--ink);color:#fff}.mini-list,.product-card p,.product-card a{display:none}.source-note{text-align:center;color:var(--muted);font-size:13px;margin:24px 0 10px}@media(max-width:720px){.product-grid{gap:8px}.product-card{padding:12px 4px;font-size:14px}}
+</style>
+<style>
+.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.product-card{grid-column:auto!important}
+.wrap{padding:10px 14px 30px}.top{margin:0 2px 10px}.search-card{margin:10px 0 8px;padding:7px 9px}.product-grid{gap:7px;margin:8px 0 14px}.product-card{padding:9px 4px}.section-title{margin:20px 2px 8px}details{margin:7px 0}summary{padding:14px 16px}.links{padding:4px 10px 10px}.item{padding:10px 8px}.note{margin-top:16px;padding:14px}.footer{margin-top:16px}
+@media(max-width:720px){.wrap{padding:8px 10px 24px}.top{margin-bottom:8px}.search-card{margin:8px 0 7px}.product-grid{gap:6px;margin:7px 0 12px}.product-card{padding:9px 3px}.section-title{margin:17px 2px 7px}summary{padding:13px 14px}}
+</style>
+<style>
+/* Keep the search control directly below the page heading while retaining the
+   section markers for the directory filter script. */
+.wrap{display:flex;flex-direction:column}
+.search-card{order:1}
+.product-grid{order:2}
+.section-title{order:3;display:none}
+.kb-section{order:4}
+.empty{order:5}
+summary{min-width:0}
+summary > .badge{flex:0 0 auto;white-space:nowrap}
+.chips{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding-bottom:2px}
+.chips button{flex:0 0 auto}
+html,body{overflow:hidden;background:transparent}
+</style>
+<style>
+/* Compact directory spacing shared by iPhone, iPad, Mac and Watch. */
+.wrap{padding:2px 10px 18px}
+.search-card{margin:2px 0 5px;padding:6px 8px;border-radius:13px}
+.search-row{gap:6px}
+.search-row input{padding:8px 10px}
+.search-row button{padding:0 11px}
+.chips{margin-top:5px;gap:4px}
+.chips button{padding:3px 8px}
+.product-grid{gap:6px;margin:5px 0 8px}
+.product-card{padding:8px 3px;border-radius:11px}
+details{margin:5px 0;border-radius:13px}
+summary{min-height:0;padding:11px 13px;line-height:1.3}
+.badge{margin-right:9px;padding:3px 8px}
+.links{padding:3px 8px 8px}
+.item{padding:8px 7px}
+@media(max-width:720px){
+  .wrap{padding:0 8px 16px}
+  .search-card{margin:0 0 5px;padding:6px 7px}
+  .product-grid{gap:5px;margin:5px 0 7px}
+  .product-card{padding:7px 2px;font-size:13px}
+  details{margin:4px 0}
+  summary{padding:10px 11px;font-size:14px}
+  summary:after{font-size:18px}
+  .badge{margin-right:7px;font-size:11px}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="hero">
+<small>APPLE SUPPORT · IPHONE</small>
+<h1>全生命周期官方知识</h1>
+<p>从产品了解、启用与使用，到维护保养、故障排查和维修售后。仅收录 Apple 中国官网内容，并精选容易混淆或较难回答的《iPhone 使用手册》条目。</p>
+<div class="stats">
+<div class="stat">
+<b>14</b>
+<span>全生命周期分类</span>
+</div>
+<div class="stat">
+<b>50+</b>
+<span>重点官方入口</span>
+</div>
+<div class="stat">
+<b>100%</b>
+<span>Apple 官网来源</span>
+</div>
+</div>
+</section>
+<section class="product-grid" aria-label="四个知识库板块">
+<button class="product-card active" type="button" data-target="lifecycle">iPhone</button>
+<button class="product-card" type="button" data-target="ipad-directory">iPad</button>
+<button class="product-card" type="button" data-target="mac-directory">Mac</button>
+<button class="product-card" type="button" data-target="watch-directory">Watch</button>
+</section>
+<div class="section-title" id="lifecycle"><h2>iPhone 全生命周期目录</h2></div>
+<details class="kb-section"><summary>01 产品资料与机型 <span class="badge">3 项</span></summary><div class="links">
+<div class="item"><a href="https://www.apple.com.cn/iphone/" target="_blank" rel="noopener">iPhone 产品官网</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://www.apple.com.cn/iphone/compare/" target="_blank" rel="noopener">比较 iPhone 机型</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108044" target="_blank" rel="noopener">识别你的 iPhone 机型</a><span class="tag">文章</span></div>
+</div></details>
+<details class="kb-section"><summary>02 设置、迁移、备份与交接 <span class="badge">10 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/105132" target="_blank" rel="noopener">设置你的 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102659" target="_blank" rel="noopener">使用“快速开始”将数据传输到新的 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/119967" target="_blank" rel="noopener">将数据从原来的 iOS 或 iPadOS 设备传输到新 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108366" target="_blank" rel="noopener">如何通过 iCloud 备份 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108796" target="_blank" rel="noopener">如何通过 Mac 备份 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104980" target="_blank" rel="noopener">在购买新 iPhone 或 iPad 时获取临时 iCloud 储存空间</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118105" target="_blank" rel="noopener">从备份恢复 iPhone、iPad 或 iPod touch</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108353" target="_blank" rel="noopener">关于 iPhone、iPad 或 iPod touch 上的加密备份</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108313" target="_blank" rel="noopener">如果你忘记了 iPhone、iPad 或 iPod touch 加密备份的密码</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109511" target="_blank" rel="noopener">出售、赠送或折抵 iPhone 或 iPad 前该怎么做</a><span class="tag">交接</span></div>
+</div></details>
+<details class="kb-section"><summary>03 iOS、账户、面容 ID 与激活锁 <span class="badge">8 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/118575" target="_blank" rel="noopener">更新你的 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108905" target="_blank" rel="noopener">如果 iPhone 或 iPad 无法更新</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102660" target="_blank" rel="noopener">Apple 账户的双重认证</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102560" target="_blank" rel="noopener">如果你认为自己的 Apple 账户被盗</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108411" target="_blank" rel="noopener">使用 iPhone 或 iPad Pro 上的面容 ID</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118243" target="_blank" rel="noopener">如果面容 ID 在你的 iPhone 或 iPad Pro 上无法正常工作</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102452" target="_blank" rel="noopener">在 iPhone 12 及更新机型上戴着口罩使用面容 ID</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108934" target="_blank" rel="noopener">如何解除激活锁</a><span class="tag">安全</span></div>
+</div></details>
+<details class="kb-section"><summary>04 蜂窝网络、eSIM 与无线连接 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/118669" target="_blank" rel="noopener">在 iPhone 上设置 eSIM</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/123878" target="_blank" rel="noopener">将 eSIM 从安卓设备转移到 iPhone</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109322" target="_blank" rel="noopener">如果无法在 iPhone 上通过 eSIM 使用双 SIM 卡功能</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120000" target="_blank" rel="noopener">如果你在 iPhone 或 iPad 上看到“SOS”、“无服务”或“正在搜索”</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108914" target="_blank" rel="noopener">如果你在 iPhone 或 iPad 上看到“无效 SIM 卡”或“无 SIM 卡”</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111786" target="_blank" rel="noopener">如果你无法在 iPhone 或 iPad 上接入无线局域网</a><span class="tag">排查</span></div>
+</div></details>
+<details class="kb-section"><summary>05 电池、充电、温度与日常保养 <span class="badge">11 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/105105" target="_blank" rel="noopener">为 iPhone 电池充电并进行维护</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/101575" target="_blank" rel="noopener">iPhone 电池和性能</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108055" target="_blank" rel="noopener">关于 iPhone 的“充电上限”和“优化电池充电”</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102432" target="_blank" rel="noopener">查看 iPhone 的电池用量</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120745" target="_blank" rel="noopener">如果 iPhone 或 iPad 电池耗电太快</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108805" target="_blank" rel="noopener">如果 iPhone 或 iPod touch 无法充电</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104949" target="_blank" rel="noopener">如果 iPhone 或 iPad 上出现“暂停充电”通知</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118431" target="_blank" rel="noopener">如果 iPhone 或 iPad 温度过高或过低</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108765" target="_blank" rel="noopener">清洁 iPhone</a><span class="tag">保养</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108039" target="_blank" rel="noopener">关于 iPhone 7 及更新机型的防溅、抗水和防尘性能</a><span class="tag">保养</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102643" target="_blank" rel="noopener">如果 iPhone 上出现液体检测提醒</a><span class="tag">排查</span></div>
+</div></details>
+<details class="kb-section"><summary>06 功能限制、密码与故障排查 <span class="badge">8 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/102514" target="_blank" rel="noopener">如果 iPhone、iPad 或 iPod touch 上的相机或闪光灯无法正常工作</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111104" target="_blank" rel="noopener">在 iPhone 或 iPad 上屏蔽电话号码、联系人和电子邮件地址</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108806" target="_blank" rel="noopener">使用“屏幕时间”来管理孩子的 iPhone 或 iPad</a><span class="tag">家庭</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/116940" target="_blank" rel="noopener">重新启动无响应的 iPhone</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118430" target="_blank" rel="noopener">使用电脑还原 iPhone 和密码</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/105039" target="_blank" rel="noopener">忘记新密码后在 72 小时内使用旧密码解锁 iPhone 或 iPad</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118106" target="_blank" rel="noopener">如果你无法更新或恢复 iPhone 或 iPod touch</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108969" target="_blank" rel="noopener">如果 iPhone、iPad 或 iPod touch 上出现恢复屏幕</a><span class="tag">排查</span></div>
+</div></details>
+<details class="kb-section"><summary>07 维修、部件、保修与 AppleCare <span class="badge">10 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/iphone/repair" target="_blank" rel="noopener">iPhone 服务和维修</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/iphone/repair/battery-replacement" target="_blank" rel="noopener">iPhone 电池服务和维修</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109519" target="_blank" rel="noopener">iPhone 或 iPad 维修前的准备工作</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102658" target="_blank" rel="noopener">iPhone 部件与维修历史</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/122259" target="_blank" rel="noopener">Apple 产品在中国大陆的硬件保修政策</a><span class="tag">政策</span></div>
+<div class="item"><a href="https://checkcoverage.apple.com/cn/zh/" target="_blank" rel="noopener">查看保障状态</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104941" target="_blank" rel="noopener">为你的 Apple 设备获取 AppleCare 保障</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118218" target="_blank" rel="noopener">取消 AppleCare 计划保障</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111801" target="_blank" rel="noopener">转让 AppleCare 计划</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/contact" target="_blank" rel="noopener">联系 Apple 支持</a><span class="tag">联系</span></div>
+</div></details>
+<details class="kb-section"><summary>08 充电器、线缆与 USB 配件 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/120619" target="_blank" rel="noopener">关于 iPhone 的充电速度</a><span class="tag">充电</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/105099" target="_blank" rel="noopener">通过 iPhone USB-C 充电和连接</a><span class="tag">连接</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111807" target="_blank" rel="noopener">关于 Made for iPhone、iPad、iPod 配件</a><span class="tag">兼容</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111752" target="_blank" rel="noopener">关于 Apple USB-C 转闪电连接线</a><span class="tag">线缆</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111806" target="_blank" rel="noopener">允许 USB 配件和其他配件连接到你的 iPhone 或 iPad</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/103258" target="_blank" rel="noopener">如何清洁 Apple 产品</a><span class="tag">保养</span></div>
+</div></details>
+<details class="kb-section"><summary>09 AirPods 与 AirTag <span class="badge">8 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/airpods" target="_blank" rel="noopener">AirPods 支持</a><span class="tag">支持</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102267" target="_blank" rel="noopener">如果 App 需要使用设备上的蓝牙</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120850" target="_blank" rel="noopener">使用 AirPods Pro 2 或 AirPods Pro 3 的听力保护功能</a><span class="tag">功能</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102479" target="_blank" rel="noopener">将“实时收听”与 AirPods 或 Beats 搭配使用</a><span class="tag">功能</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/101602" target="_blank" rel="noopener">如何将 AirTag 添加到“查找”</a><span class="tag">设置</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111847" target="_blank" rel="noopener">AirTag 技术规格</a><span class="tag">规格</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/126203" target="_blank" rel="noopener">AirTag（第二代）技术规格</a><span class="tag">规格</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102600" target="_blank" rel="noopener">如何更换 AirTag 中的电池</a><span class="tag">保养</span></div>
+</div></details>
+<div class="section-title" id="ipad-directory"><h2>iPad 全生命周期目录</h2></div>
+<details class="kb-section"><summary>01 产品资料与机型 <span class="badge">3 项</span></summary><div class="links">
+<div class="item"><a href="https://www.apple.com.cn/ipad/" target="_blank" rel="noopener">iPad 产品官网</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://www.apple.com.cn/ipad/compare/" target="_blank" rel="noopener">比较 iPad 机型</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/ipad" target="_blank" rel="noopener">iPad 支持</a><span class="tag">支持</span></div>
+</div></details>
+<details class="kb-section"><summary>02 设置、迁移、备份与交接 <span class="badge">5 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/105132" target="_blank" rel="noopener">设置你的 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102659" target="_blank" rel="noopener">使用“快速开始”将数据传输到新的 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108366" target="_blank" rel="noopener">如何通过 iCloud 备份 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118105" target="_blank" rel="noopener">从备份恢复 iPhone、iPad 或 iPod touch</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109511" target="_blank" rel="noopener">出售、赠送或折抵 iPhone 或 iPad 前该怎么做</a><span class="tag">交接</span></div>
+</div></details>
+<details class="kb-section"><summary>03 iPadOS、多任务、键盘与外接设备 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/118575" target="_blank" rel="noopener">更新你的 iPhone 或 iPad</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/105075" target="_blank" rel="noopener">在 iPad 上打开或关闭“台前调度”</a><span class="tag">功能</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108894" target="_blank" rel="noopener">通过 iPad 上的 USB-C 端口进行充电和连接</a><span class="tag">连接</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111806" target="_blank" rel="noopener">允许 USB 配件和其他配件连接到你的 iPhone 或 iPad</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108762" target="_blank" rel="noopener">设置和使用适用于 iPad 的妙控键盘</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108983" target="_blank" rel="noopener">如果你无法将 iPad 连接到妙控键盘、妙控键盘双面夹、智能键盘或键盘式智能双面夹</a><span class="tag">排查</span></div>
+</div></details>
+<details class="kb-section"><summary>04 账户、网络、面容 ID 与家庭安全 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/111786" target="_blank" rel="noopener">如果你无法在 iPhone 或 iPad 上接入无线局域网</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102660" target="_blank" rel="noopener">Apple 账户的双重认证</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118243" target="_blank" rel="noopener">如果面容 ID 在你的 iPhone 或 iPad Pro 上无法正常工作</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108934" target="_blank" rel="noopener">如何解除激活锁</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108806" target="_blank" rel="noopener">使用“屏幕时间”来管理孩子的 iPhone 或 iPad</a><span class="tag">家庭</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/105121" target="_blank" rel="noopener">使用家长控制来管理你孩子的 iPhone 或 iPad</a><span class="tag">家庭</span></div>
+</div></details>
+<details class="kb-section"><summary>05 电池、充电、温度与保养 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/117759" target="_blank" rel="noopener">如何在 iPad 上检查电池健康状况和历史记录</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118418" target="_blank" rel="noopener">关于为 iPad 电池充电并进行维护</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120745" target="_blank" rel="noopener">如果 iPhone 或 iPad 电池耗电太快</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102612" target="_blank" rel="noopener">如果你的 iPad 无法充电</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/118431" target="_blank" rel="noopener">如果 iPhone 或 iPad 温度过高或过低</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/103258" target="_blank" rel="noopener">如何清洁 Apple 产品</a><span class="tag">保养</span></div>
+</div></details>
+<details class="kb-section"><summary>06 无法开机、更新与恢复排查 <span class="badge">4 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/102642" target="_blank" rel="noopener">如果 iPad 无法开机或死机</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108905" target="_blank" rel="noopener">如果 iPhone 或 iPad 无法更新</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108969" target="_blank" rel="noopener">如果 iPhone、iPad 或 iPod touch 上出现恢复屏幕</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102514" target="_blank" rel="noopener">如果 iPhone、iPad 或 iPod touch 上的相机或闪光灯无法正常工作</a><span class="tag">排查</span></div>
+</div></details>
+<details class="kb-section"><summary>07 维修、部件、保修与 AppleCare <span class="badge">8 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/ipad/repair" target="_blank" rel="noopener">iPad 服务和维修</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109519" target="_blank" rel="noopener">iPhone 或 iPad 维修前的准备工作</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120579" target="_blank" rel="noopener">使用“维修助理”完成 iPhone 或 iPad 维修</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120626" target="_blank" rel="noopener">关于正品 iPad 显示屏</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/122259" target="_blank" rel="noopener">Apple 产品在中国大陆的硬件保修政策</a><span class="tag">政策</span></div>
+<div class="item"><a href="https://checkcoverage.apple.com/cn/zh/" target="_blank" rel="noopener">查看保障状态</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104941" target="_blank" rel="noopener">为你的 Apple 设备获取 AppleCare 保障</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/contact" target="_blank" rel="noopener">联系 Apple 支持</a><span class="tag">联系</span></div>
+</div></details>
+<details class="kb-section"><summary>08 Apple Pencil 完整型号与兼容性 <span class="badge">7 项</span></summary><div class="links">
+<div class="item"><a href="https://www.apple.com.cn/apple-pencil/" target="_blank" rel="noopener">Apple Pencil 产品官网</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108937" target="_blank" rel="noopener">Apple Pencil 兼容性</a><span class="tag">兼容</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120123" target="_blank" rel="noopener">Apple Pencil Pro - 技术规格</a><span class="tag">规格</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/121318" target="_blank" rel="noopener">Apple Pencil (USB-C) - 技术规格</a><span class="tag">规格</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111889" target="_blank" rel="noopener">Apple Pencil (第二代) - 技术规格</a><span class="tag">规格</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111920" target="_blank" rel="noopener">Apple Pencil (第一代) - 技术规格</a><span class="tag">规格</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108788" target="_blank" rel="noopener">如果你无法将 Apple Pencil 与 iPad 配对</a><span class="tag">排查</span></div>
+</div></details>
+<details class="kb-section"><summary>09 iPad 键盘与键盘保护套 <span class="badge">3 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/108762" target="_blank" rel="noopener">设置和使用适用于 iPad 的妙控键盘</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108361" target="_blank" rel="noopener">将键盘式智能双面夹或智能键盘与 iPad 连接并搭配使用</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108983" target="_blank" rel="noopener">如果你无法将 iPad 连接到妙控键盘、妙控键盘双面夹、智能键盘或键盘式智能双面夹</a><span class="tag">排查</span></div>
+</div></details>
+<div class="section-title" id="mac-directory"><h2>Mac 全生命周期目录</h2></div>
+<details class="kb-section"><summary>01 产品资料与机型 <span class="badge">4 项</span></summary><div class="links">
+<div class="item"><a href="https://www.apple.com.cn/mac/" target="_blank" rel="noopener">Mac 产品官网</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://www.apple.com.cn/mac/compare/" target="_blank" rel="noopener">比较 Mac 机型</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/mac/laptops" target="_blank" rel="noopener">Mac 笔记本电脑支持</a><span class="tag">支持</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/mac/desktops" target="_blank" rel="noopener">Mac 台式电脑支持</a><span class="tag">支持</span></div>
+</div></details>
+<details class="kb-section"><summary>02 设置、迁移、备份与设备交接 <span class="badge">5 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/102613" target="_blank" rel="noopener">使用“迁移助理”传输到新 Mac</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104984" target="_blank" rel="noopener">使用“时间机器”备份你的 Mac</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102551" target="_blank" rel="noopener">从备份恢复 Mac</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102773" target="_blank" rel="noopener">出售、赠送、折抵或回收 Mac 前该怎么做</a><span class="tag">交接</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102664" target="_blank" rel="noopener">抹掉 Mac 并还原为出厂设置</a><span class="tag">交接</span></div>
+</div></details>
+<details class="kb-section"><summary>03 macOS、账户、激活锁与恢复 <span class="badge">5 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/macos" target="_blank" rel="noopener">macOS 支持</a><span class="tag">支持</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108382" target="_blank" rel="noopener">在 Mac 上更新 macOS</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102655" target="_blank" rel="noopener">如何重新安装 macOS</a><span class="tag">恢复</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102660" target="_blank" rel="noopener">Apple 账户的双重认证</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102541" target="_blank" rel="noopener">Mac 激活锁</a><span class="tag">安全</span></div>
+</div></details>
+<details class="kb-section"><summary>04 端口、显示器与输入设备 <span class="badge">5 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/109523" target="_blank" rel="noopener">识别 Mac 上的端口</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102555" target="_blank" rel="noopener">将显示器连接至 Mac</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102501" target="_blank" rel="noopener">如果外接显示器处于黑屏状态或者分辨率较低</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102498" target="_blank" rel="noopener">如果你无法将妙控键盘、妙控鼠标或妙控板连接到 Mac</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/displays" target="_blank" rel="noopener">Apple 显示器支持</a><span class="tag">支持</span></div>
+</div></details>
+<details class="kb-section"><summary>05 电池、充电、温度与保养 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/108376" target="_blank" rel="noopener">如果你在 Mac 笔记本电脑上看到电池“建议维修”</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102588" target="_blank" rel="noopener">关于 Mac 笔记本电脑中的电池健康管理</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102888" target="_blank" rel="noopener">确定 Mac 笔记本电脑的电池循环计数</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109509" target="_blank" rel="noopener">将电源适配器与 Mac 搭配使用</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102172" target="_blank" rel="noopener">如果 kernel_task 正在大量占用 Mac CPU 资源</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/103258" target="_blank" rel="noopener">如何清洁 Apple 产品</a><span class="tag">保养</span></div>
+</div></details>
+<details class="kb-section"><summary>06 启动符号、诊断与故障排查 <span class="badge">5 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/102675" target="_blank" rel="noopener">如果你的 Mac 无法顺利完成启动</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102575" target="_blank" rel="noopener">如果你的 Mac 在启动时卡在空白屏幕处</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102601" target="_blank" rel="noopener">如果 Mac 在启动时显示问号</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102603" target="_blank" rel="noopener">Mac 的启动组合键</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102550" target="_blank" rel="noopener">使用“Apple 诊断”测试你的 Mac</a><span class="tag">诊断</span></div>
+</div></details>
+<details class="kb-section"><summary>07 维修、保修与 AppleCare <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/mac-laptops/repair" target="_blank" rel="noopener">Mac 笔记本电脑服务和维修</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/mac-desktops/repair" target="_blank" rel="noopener">Mac 台式电脑服务和维修</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/122259" target="_blank" rel="noopener">Apple 产品在中国大陆的硬件保修政策</a><span class="tag">政策</span></div>
+<div class="item"><a href="https://checkcoverage.apple.com/cn/zh/" target="_blank" rel="noopener">查看保障状态</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104941" target="_blank" rel="noopener">为你的 Apple 设备获取 AppleCare 保障</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/contact" target="_blank" rel="noopener">联系 Apple 支持</a><span class="tag">联系</span></div>
+</div></details>
+<div class="section-title" id="watch-directory"><h2>Apple Watch 全生命周期目录</h2></div>
+<details class="kb-section"><summary>01 产品、设置、配对与蜂窝网络 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://www.apple.com.cn/watch/" target="_blank" rel="noopener">Apple Watch 产品官网</a><span class="tag">官网</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/watch" target="_blank" rel="noopener">Apple Watch 支持</a><span class="tag">支持</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109015" target="_blank" rel="noopener">设置你的 Apple Watch</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108360" target="_blank" rel="noopener">如果 Apple Watch 无法与 iPhone 连接或配对</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/111821" target="_blank" rel="noopener">如果你无法将 Apple Watch 与 iPhone 配对</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/119601" target="_blank" rel="noopener">在 Apple Watch 上设置蜂窝网络</a><span class="tag">文章</span></div>
+</div></details>
+<details class="kb-section"><summary>02 密码、激活锁、抹掉与设备交接 <span class="badge">4 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/108348" target="_blank" rel="noopener">如果你忘记了 Apple Watch 密码</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102573" target="_blank" rel="noopener">关于 Apple Watch 上的激活锁</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108372" target="_blank" rel="noopener">取消配对并抹掉 Apple Watch</a><span class="tag">交接</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102542" target="_blank" rel="noopener">在出售、赠送或折抵 Apple Watch，或从他人手中购买 Apple Watch 前该怎么做</a><span class="tag">交接</span></div>
+</div></details>
+<details class="kb-section"><summary>03 健康、生命体征与紧急安全 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/120278" target="_blank" rel="noopener">在 Apple Watch 上使用移动心电图房颤提示软件做心电图</a><span class="tag">健康</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/120142" target="_blank" rel="noopener">使用 Apple Watch 跟踪你的夜间生命体征</a><span class="tag">健康</span></div>
+<div class="item"><a href="https://www.apple.com.cn/watchos/feature-availability/" target="_blank" rel="noopener">watchOS 功能可用性</a><span class="tag">可用性</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108896" target="_blank" rel="noopener">在 Apple Watch 上使用摔倒检测功能</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104959" target="_blank" rel="noopener">使用 iPhone 或 Apple Watch 上的“车祸检测”功能在发生事故时呼救</a><span class="tag">安全</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108374" target="_blank" rel="noopener">使用 Apple Watch 上的“SOS 紧急联络”功能</a><span class="tag">安全</span></div>
+</div></details>
+<details class="kb-section"><summary>04 电池、充电、防水、清洁与表带 <span class="badge">6 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/108927" target="_blank" rel="noopener">如果 Apple Watch 无法开机或无法充电</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/122789" target="_blank" rel="noopener">如果 Apple Watch 电池耗电太快</a><span class="tag">排查</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/109522" target="_blank" rel="noopener">关于 Apple Watch 的防水性能</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108352" target="_blank" rel="noopener">如何使用“入水锁定”并排出 Apple Watch 中的积水</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108893" target="_blank" rel="noopener">如何清洁 Apple Watch</a><span class="tag">保养</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/108908" target="_blank" rel="noopener">更换 Apple Watch 表带</a><span class="tag">兼容</span></div>
+</div></details>
+<details class="kb-section"><summary>05 维修准备、维修后与保障 <span class="badge">7 项</span></summary><div class="links">
+<div class="item"><a href="https://support.apple.com/zh-cn/watch/repair" target="_blank" rel="noopener">Apple Watch 服务和维修</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102868" target="_blank" rel="noopener">Apple Watch 维修预约前的准备工作</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/102072" target="_blank" rel="noopener">在维修完成后使用你的 Apple Watch</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/122259" target="_blank" rel="noopener">Apple 产品在中国大陆的硬件保修政策</a><span class="tag">政策</span></div>
+<div class="item"><a href="https://checkcoverage.apple.com/cn/zh/" target="_blank" rel="noopener">查看保障状态</a><span class="tag">服务</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/104941" target="_blank" rel="noopener">为你的 Apple 设备获取 AppleCare 保障</a><span class="tag">文章</span></div>
+<div class="item"><a href="https://support.apple.com/zh-cn/contact" target="_blank" rel="noopener">联系 Apple 支持</a><span class="tag">联系</span></div>
+</div></details>
+<div id="empty" class="empty">本页没有匹配条目，可点击“搜索官网”继续在 Apple 支持中查找。</div>
+<section class="search-card" aria-label="官网搜索">
+<h2>官网搜索</h2>
+<form class="search-row" action="https://support.apple.com/kb/index" method="get" target="_blank">
+<input id="quickSearch" name="q" type="search" placeholder="在本页筛选，或搜索 Apple 官网文章" autocomplete="off">
+<input type="hidden" name="page" value="search">
+<input type="hidden" name="locale" value="zh_CN">
+<input type="hidden" name="type" value="organic">
+<input type="hidden" name="src" value="globalnav_support">
+<button type="submit">搜索官网</button>
+</form>
+<div class="search-help"><span id="resultText">输入关键词即可筛选本页目录</span><span>点击“搜索官网”查找 Apple 最新文章</span></div>
+<div class="chips"><button type="button" data-key="电池">电池</button><button type="button" data-key="eSIM">eSIM</button><button type="button" data-key="相机">相机</button><button type="button" data-key="维修">维修</button><button type="button" data-key="AppleCare">AppleCare</button></div>
+</section>
+</main>
+<script>(function(){var i=document.getElementById('quickSearch'),s=[].slice.call(document.querySelectorAll('main > .kb-section')),t=document.getElementById('resultText'),e=document.getElementById('empty'),heads=['lifecycle','ipad-directory','mac-directory','watch-directory'],active='lifecycle',groups=new Map(),current=null;[].slice.call(document.querySelectorAll('main > .section-title')).forEach(function(h){if(heads.indexOf(h.id)>-1){current=h.id;groups.set(h.id,{head:h,items:[]})}});s.forEach(function(x){var p=x.previousElementSibling;while(p&&!groups.has(p.id))p=p.previousElementSibling;var g=p&&groups.get(p.id);if(g)g.items.push(x)});function groupOf(x){var p=x.previousElementSibling;while(p&&!groups.has(p.id))p=p.previousElementSibling;return p&&groups.get(p.id)}function f(){var q=i.value.trim().toLowerCase(),n=0;s.forEach(function(x){var g=groupOf(x),ok=g&&g.head.id===active&&(!q||x.textContent.toLowerCase().indexOf(q)>-1);x.style.display=ok?'':'none';if(ok){n++;if(q)x.open=true}});e.style.display=n?'none':'block';t.textContent=q?'找到 '+n+' 个相关分类':'输入关键词即可筛选本页目录'}function show(id){active=id;document.querySelectorAll('.product-card').forEach(function(b){b.classList.toggle('active',b.getAttribute('data-target')===id)});heads.forEach(function(k){var g=groups.get(k);if(!g)return;g.head.style.display=k===id?'':'none';g.items.forEach(function(x){x.style.display=k===id?'':'none'})});f()}document.querySelectorAll('[data-target]').forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-target'))})});i.addEventListener('input',f);document.querySelectorAll('[data-key]').forEach(function(b){b.addEventListener('click',function(){i.value=b.getAttribute('data-key');f();i.focus()})});show('lifecycle')})();</script>
+</body>
+</html>
